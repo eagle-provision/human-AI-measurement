@@ -110,7 +110,7 @@ class ResnetConditionHR(nn.Module):
 
 		return al_out, fg_out
 
-############################## part ##################################
+########################## part ##############################
 
 
 
@@ -160,7 +160,6 @@ class conv3x3s1(nn.Module):
 
 
 
-
 class conv1x1(nn.Module):
 	'''(conv => BN => ReLU)'''
 	def __init__(self, in_ch, out_ch):
@@ -174,7 +173,6 @@ class conv1x1(nn.Module):
 	def forward(self, x):
 		x = self.conv(x)
 		return x
-
 
 
 class upconv3x3(nn.Module):
@@ -244,7 +242,7 @@ class ResnetBlock(nn.Module):
 		return out
 
 
-##################################### Discriminators ####################################################
+################################## Discriminators #################################################
 
 class MultiscaleDiscriminator(nn.Module):
 	def __init__(self, input_nc, ndf=64, n_layers=3, norm_layer=nn.BatchNorm2d, 
